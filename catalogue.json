@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "version": 2,
+  "reviewedAt": "",
+  "batchId": "",
+  "products": [
+    {
+      "id": "premium-cashew-250g",
+      "name": "Premium Cashew",
+      "grade": "Raw & Natural",
+      "unit": "250 g pack",
+      "pricePaise": null,
+      "active": true,
+      "image": "images/premium-cashew-250g-5bd2b945fc6654b1e9749abd.webp"
+    },
+    {
+      "id": "premium-cashew-500g",
+      "name": "Premium Cashew",
+      "grade": "Raw & Natural",
+      "unit": "500 g pack",
+      "pricePaise": null,
+      "active": true,
+      "image": "images/premium-cashew-500g-a63dfd61e0cc2988ff5ee1e6.webp"
+    },
+    {
+      "id": "cashew-roasted-salted-250g",
+      "name": "Cashew",
+      "grade": "Roasted & Salted",
+      "unit": "250 g pack",
+      "pricePaise": null,
+      "active": true,
+      "image": "images/cashew-roasted-salted-250g-3f94934dc8fd7a96f32cf1d7.webp"
+    },
+    {
+      "id": "cashew-roasted-masala-250g",
+      "name": "Cashew",
+      "grade": "Roasted & Masala",
+      "unit": "250 g pack",
+      "pricePaise": null,
+      "active": true,
+      "image": "images/cashew-roasted-masala-250g-ea2f099229282daea2b9068e.webp"
+    },
+    {
+      "id": "pistachio-roasted-salted-250g",
+      "name": "Pistachio",
+      "grade": "Roasted & Salted",
+      "unit": "250 g pack",
+      "pricePaise": null,
+      "active": true,
+      "image": "images/pistachio-roasted-salted-250g-898782d12d64bb3a8a896da5.webp"
+    },
+    {
+      "id": "premium-chia-seeds-250g",
+      "name": "Premium Chia Seeds",
+      "grade": "",
+      "unit": "250 g pack",
+      "pricePaise": null,
+      "active": true,
+      "image": "images/premium-chia-seeds-250g-eba9abd62f77a456768dba73.webp"
+    },
+    {
+      "id": "california-almonds-250g",
+      "name": "California Almonds",
+      "grade": "Raw & Natural",
+      "unit": "250 g pack",
+      "pricePaise": null,
+      "active": true,
+      "image": "images/california-almonds-250g-33b2bd78600f27374d4075a5.webp"
+    },
+    {
+      "id": "almonds-roasted-salted-250g",
+      "name": "Almonds",
+      "grade": "Roasted & Salted",
+      "unit": "250 g pack",
+      "pricePaise": null,
+      "active": true,
+      "image": "images/almonds-roasted-salted-250g-02e618abd8bf52f2366a5c58.webp"
+    }
+  ]
+}
