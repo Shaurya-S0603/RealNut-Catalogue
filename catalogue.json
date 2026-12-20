@@ -1,42 +1,42 @@
 {
   "schema": 1,
-  "version": 2,
-  "reviewedAt": "",
-  "batchId": "",
+  "version": 3,
+  "reviewedAt": "2026-12-20T17:16:22Z",
+  "batchId": "f6e3df32-1261-416e-bcb9-6248ca05b268",
   "products": [
     {
       "id": "premium-cashew-250g",
       "name": "Premium Cashew",
-      "grade": "Raw & Natural",
+      "grade": "Raw & Natural · W320",
       "unit": "250 g pack",
-      "pricePaise": null,
+      "pricePaise": 25000,
       "active": true,
       "image": "images/premium-cashew-250g-5bd2b945fc6654b1e9749abd.webp"
     },
     {
       "id": "premium-cashew-500g",
       "name": "Premium Cashew",
-      "grade": "Raw & Natural",
+      "grade": "Raw & Natural · W320",
       "unit": "500 g pack",
-      "pricePaise": null,
+      "pricePaise": 50000,
       "active": true,
       "image": "images/premium-cashew-500g-a63dfd61e0cc2988ff5ee1e6.webp"
     },
     {
       "id": "cashew-roasted-salted-250g",
       "name": "Cashew",
-      "grade": "Roasted & Salted",
+      "grade": "Roasted & Salted · W240",
       "unit": "250 g pack",
-      "pricePaise": null,
+      "pricePaise": 27500,
       "active": true,
       "image": "images/cashew-roasted-salted-250g-3f94934dc8fd7a96f32cf1d7.webp"
     },
     {
       "id": "cashew-roasted-masala-250g",
       "name": "Cashew",
-      "grade": "Roasted & Masala",
+      "grade": "Roasted & Masala · W240",
       "unit": "250 g pack",
-      "pricePaise": null,
+      "pricePaise": 27500,
       "active": true,
       "image": "images/cashew-roasted-masala-250g-ea2f099229282daea2b9068e.webp"
     },
@@ -45,7 +45,7 @@
       "name": "Pistachio",
       "grade": "Roasted & Salted",
       "unit": "250 g pack",
-      "pricePaise": null,
+      "pricePaise": 42000,
       "active": true,
       "image": "images/pistachio-roasted-salted-250g-898782d12d64bb3a8a896da5.webp"
     },
@@ -54,7 +54,7 @@
       "name": "Premium Chia Seeds",
       "grade": "",
       "unit": "250 g pack",
-      "pricePaise": null,
+      "pricePaise": 8125,
       "active": true,
       "image": "images/premium-chia-seeds-250g-eba9abd62f77a456768dba73.webp"
     },
@@ -63,7 +63,7 @@
       "name": "California Almonds",
       "grade": "Raw & Natural",
       "unit": "250 g pack",
-      "pricePaise": null,
+      "pricePaise": 25625,
       "active": true,
       "image": "images/california-almonds-250g-33b2bd78600f27374d4075a5.webp"
     },
@@ -72,7 +72,7 @@
       "name": "Almonds",
       "grade": "Roasted & Salted",
       "unit": "250 g pack",
-      "pricePaise": null,
+      "pricePaise": 27000,
       "active": true,
       "image": "images/almonds-roasted-salted-250g-02e618abd8bf52f2366a5c58.webp"
     }
