@@ -3,10 +3,10 @@
   "schema": 1,
   "schemaVersion": 1,
   "currency": "INR",
-  "publishedAt": "2026-12-21T09:36:49.961094Z",
-  "version": 10,
-  "reviewedAt": "2026-12-21T09:36:49.961094Z",
-  "batchId": "2fbaf6f5-c22f-440b-aa2e-35c9d03f81f0",
+  "publishedAt": "2026-12-21T09:58:55.789754Z",
+  "version": 11,
+  "reviewedAt": "2026-12-21T09:58:55.789754Z",
+  "batchId": "82bcf774-5b32-4a4e-a8d8-95d2df1711c5",
   "products": [
     {
       "id": "premium-cashew-250g",
@@ -16,7 +16,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "250 g pack",
-      "pricePaise": 25000,
+      "pricePaise": 26250,
       "active": true,
       "image": "images\/premium-cashew-250g-5bd2b945fc6654b1e9749abd.webp"
     },
