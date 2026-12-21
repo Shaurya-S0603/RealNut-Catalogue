@@ -1,80 +1,108 @@
 {
+  "minWriterVersionCode": 7,
   "schema": 1,
-  "version": 3,
-  "reviewedAt": "2026-12-20T17:16:22Z",
-  "batchId": "f6e3df32-1261-416e-bcb9-6248ca05b268",
+  "schemaVersion": 1,
+  "currency": "INR",
+  "publishedAt": "2026-12-21T09:27:10.175027Z",
+  "version": 4,
+  "reviewedAt": "2026-12-21T09:27:10.175027Z",
+  "batchId": "60961f8f-b041-489b-8bd9-9d80b46f746c",
   "products": [
     {
       "id": "premium-cashew-250g",
       "name": "Premium Cashew",
       "grade": "Raw & Natural · W320",
+      "sku": "premium-cashew-250g",
+      "description": "",
+      "videoUrl": "",
       "unit": "250 g pack",
       "pricePaise": 25000,
       "active": true,
-      "image": "images/premium-cashew-250g-5bd2b945fc6654b1e9749abd.webp"
+      "image": "images\/premium-cashew-250g-5bd2b945fc6654b1e9749abd.webp"
     },
     {
       "id": "premium-cashew-500g",
       "name": "Premium Cashew",
       "grade": "Raw & Natural · W320",
+      "sku": "premium-cashew-500g",
+      "description": "",
+      "videoUrl": "",
       "unit": "500 g pack",
       "pricePaise": 50000,
       "active": true,
-      "image": "images/premium-cashew-500g-a63dfd61e0cc2988ff5ee1e6.webp"
+      "image": "images\/premium-cashew-500g-a63dfd61e0cc2988ff5ee1e6.webp"
     },
     {
       "id": "cashew-roasted-salted-250g",
       "name": "Cashew",
       "grade": "Roasted & Salted · W240",
+      "sku": "cashew-roasted-salted-250g",
+      "description": "",
+      "videoUrl": "",
       "unit": "250 g pack",
       "pricePaise": 27500,
       "active": true,
-      "image": "images/cashew-roasted-salted-250g-3f94934dc8fd7a96f32cf1d7.webp"
+      "image": "images\/cashew-roasted-salted-250g-3f94934dc8fd7a96f32cf1d7.webp"
     },
     {
       "id": "cashew-roasted-masala-250g",
       "name": "Cashew",
       "grade": "Roasted & Masala · W240",
+      "sku": "cashew-roasted-masala-250g",
+      "description": "",
+      "videoUrl": "",
       "unit": "250 g pack",
       "pricePaise": 27500,
       "active": true,
-      "image": "images/cashew-roasted-masala-250g-ea2f099229282daea2b9068e.webp"
+      "image": "images\/cashew-roasted-masala-250g-ea2f099229282daea2b9068e.webp"
     },
     {
       "id": "pistachio-roasted-salted-250g",
       "name": "Pistachio",
       "grade": "Roasted & Salted",
+      "sku": "pistachio-roasted-salted-250g",
+      "description": "",
+      "videoUrl": "",
       "unit": "250 g pack",
       "pricePaise": 42000,
       "active": true,
-      "image": "images/pistachio-roasted-salted-250g-898782d12d64bb3a8a896da5.webp"
+      "image": "images\/pistachio-roasted-salted-250g-898782d12d64bb3a8a896da5.webp"
     },
     {
       "id": "premium-chia-seeds-250g",
       "name": "Premium Chia Seeds",
       "grade": "",
+      "sku": "premium-chia-seeds-250g",
+      "description": "",
+      "videoUrl": "",
       "unit": "250 g pack",
       "pricePaise": 8125,
       "active": true,
-      "image": "images/premium-chia-seeds-250g-eba9abd62f77a456768dba73.webp"
+      "image": "images\/premium-chia-seeds-250g-eba9abd62f77a456768dba73.webp"
     },
     {
       "id": "california-almonds-250g",
       "name": "California Almonds",
       "grade": "Raw & Natural",
+      "sku": "california-almonds-250g",
+      "description": "",
+      "videoUrl": "",
       "unit": "250 g pack",
       "pricePaise": 25625,
       "active": true,
-      "image": "images/california-almonds-250g-33b2bd78600f27374d4075a5.webp"
+      "image": "images\/california-almonds-250g-33b2bd78600f27374d4075a5.webp"
     },
     {
       "id": "almonds-roasted-salted-250g",
       "name": "Almonds",
       "grade": "Roasted & Salted",
+      "sku": "almonds-roasted-salted-250g",
+      "description": "",
+      "videoUrl": "",
       "unit": "250 g pack",
-      "pricePaise": 27000,
+      "pricePaise": 27500,
       "active": true,
-      "image": "images/almonds-roasted-salted-250g-02e618abd8bf52f2366a5c58.webp"
+      "image": "images\/almonds-roasted-salted-250g-02e618abd8bf52f2366a5c58.webp"
     }
   ]
 }
