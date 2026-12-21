@@ -3,10 +3,10 @@
   "schema": 1,
   "schemaVersion": 1,
   "currency": "INR",
-  "publishedAt": "2026-12-21T09:28:01.887077Z",
-  "version": 5,
-  "reviewedAt": "2026-12-21T09:28:01.887077Z",
-  "batchId": "b497b712-bf83-48d6-abbf-d326b73ccc1e",
+  "publishedAt": "2026-12-21T09:28:30.839086Z",
+  "version": 6,
+  "reviewedAt": "2026-12-21T09:28:30.839086Z",
+  "batchId": "14d238a4-3db9-4b47-be42-1656a9be7653",
   "products": [
     {
       "id": "premium-cashew-250g",
