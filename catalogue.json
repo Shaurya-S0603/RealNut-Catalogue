@@ -3,10 +3,10 @@
   "schema": 1,
   "schemaVersion": 1,
   "currency": "INR",
-  "publishedAt": "2026-12-21T09:27:10.175027Z",
-  "version": 4,
-  "reviewedAt": "2026-12-21T09:27:10.175027Z",
-  "batchId": "60961f8f-b041-489b-8bd9-9d80b46f746c",
+  "publishedAt": "2026-12-21T09:28:01.887077Z",
+  "version": 5,
+  "reviewedAt": "2026-12-21T09:28:01.887077Z",
+  "batchId": "b497b712-bf83-48d6-abbf-d326b73ccc1e",
   "products": [
     {
       "id": "premium-cashew-250g",
@@ -52,7 +52,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "250 g pack",
-      "pricePaise": 27500,
+      "pricePaise": 30000,
       "active": true,
       "image": "images\/cashew-roasted-masala-250g-ea2f099229282daea2b9068e.webp"
     },
@@ -100,7 +100,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "250 g pack",
-      "pricePaise": 27500,
+      "pricePaise": 27000,
       "active": true,
       "image": "images\/almonds-roasted-salted-250g-02e618abd8bf52f2366a5c58.webp"
     }
