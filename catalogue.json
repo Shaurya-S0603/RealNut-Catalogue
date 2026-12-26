@@ -3,10 +3,10 @@
   "schema": 1,
   "schemaVersion": 1,
   "currency": "INR",
-  "publishedAt": "2026-12-26T13:44:05.801453Z",
-  "version": 21,
-  "reviewedAt": "2026-12-26T13:44:05.801453Z",
-  "batchId": "1ca3fe5f-3c9a-4030-8138-aa67d5a6ab89",
+  "publishedAt": "2026-12-26T13:45:15.046514Z",
+  "version": 22,
+  "reviewedAt": "2026-12-26T13:45:15.046514Z",
+  "batchId": "50124b58-ce91-4713-964b-3d6e9c8d1122",
   "products": [
     {
       "masterSku": "RN-PK-001",
@@ -202,6 +202,18 @@
       "pricePaise": 59900,
       "active": true,
       "image": "images\/product-de2ebe67e3fe93ccbfdec827.webp"
+    },
+    {
+      "id": "product-791aa07a-904a-4281-b5d8-85e70a5edd06",
+      "name": "x",
+      "grade": "x",
+      "sku": "xc",
+      "description": "x",
+      "videoUrl": "",
+      "unit": "250 g pack",
+      "pricePaise": 25000,
+      "active": true,
+      "image": "images\/product-2c6f2b0d66c28a118250aacf.webp"
     }
   ]
 }
