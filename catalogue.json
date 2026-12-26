@@ -3,10 +3,10 @@
   "schema": 1,
   "schemaVersion": 1,
   "currency": "INR",
-  "publishedAt": "2026-12-26T13:45:15.046514Z",
-  "version": 22,
-  "reviewedAt": "2026-12-26T13:45:15.046514Z",
-  "batchId": "50124b58-ce91-4713-964b-3d6e9c8d1122",
+  "publishedAt": "2026-12-26T13:45:52.679211Z",
+  "version": 23,
+  "reviewedAt": "2026-12-26T13:45:52.679211Z",
+  "batchId": "4e5e28d8-94f8-4bf2-a91f-173f543ee5b2",
   "products": [
     {
       "masterSku": "RN-PK-001",
@@ -212,7 +212,7 @@
       "videoUrl": "",
       "unit": "250 g pack",
       "pricePaise": 25000,
-      "active": true,
+      "active": false,
       "image": "images\/product-2c6f2b0d66c28a118250aacf.webp"
     }
   ]
