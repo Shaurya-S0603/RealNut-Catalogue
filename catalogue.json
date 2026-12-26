@@ -3,10 +3,10 @@
   "schema": 1,
   "schemaVersion": 1,
   "currency": "INR",
-  "publishedAt": "2026-12-26T13:45:52.679211Z",
-  "version": 23,
-  "reviewedAt": "2026-12-26T13:45:52.679211Z",
-  "batchId": "4e5e28d8-94f8-4bf2-a91f-173f543ee5b2",
+  "publishedAt": "2026-12-26T13:51:09.203830Z",
+  "version": 24,
+  "reviewedAt": "2026-12-26T13:51:09.203830Z",
+  "batchId": "9f870423-6f87-4865-9c44-804b48f0fbb5",
   "products": [
     {
       "masterSku": "RN-PK-001",
@@ -17,7 +17,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "250 g pack",
-      "pricePaise": 39900,
+      "pricePaise": 40000,
       "active": true,
       "image": "images\/premium-cashew-250g-5bd2b945fc6654b1e9749abd.webp"
     },
@@ -30,7 +30,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "500 g pack",
-      "pricePaise": 59900,
+      "pricePaise": 60000,
       "active": true,
       "image": "images\/premium-cashew-500g-a63dfd61e0cc2988ff5ee1e6.webp"
     },
@@ -56,7 +56,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "250 g pack",
-      "pricePaise": 38900,
+      "pricePaise": 39000,
       "active": true,
       "image": "images\/cashew-roasted-masala-250g-ea2f099229282daea2b9068e.webp"
     },
@@ -108,7 +108,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "250 g pack",
-      "pricePaise": 39900,
+      "pricePaise": 40000,
       "active": true,
       "image": "images\/almonds-roasted-salted-250g-02e618abd8bf52f2366a5c58.webp"
     },
@@ -199,7 +199,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "500 g pack",
-      "pricePaise": 59900,
+      "pricePaise": 60000,
       "active": true,
       "image": "images\/product-de2ebe67e3fe93ccbfdec827.webp"
     },
