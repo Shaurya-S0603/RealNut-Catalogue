@@ -3,12 +3,13 @@
   "schema": 1,
   "schemaVersion": 1,
   "currency": "INR",
-  "publishedAt": "2026-12-26T12:46:09Z",
-  "version": 18,
-  "reviewedAt": "2026-12-21T20:01:56.332518Z",
-  "batchId": "fd628674-aa9f-4c72-a451-f34feac75169",
+  "publishedAt": "2026-12-26T13:12:33.276050Z",
+  "version": 19,
+  "reviewedAt": "2026-12-26T13:12:33.276050Z",
+  "batchId": "703a2520-f449-4770-ae79-83c90d7ed5d3",
   "products": [
     {
+      "masterSku": "RN-PK-001",
       "id": "premium-cashew-250g",
       "name": "Premium Cashew",
       "grade": "Raw & Natural · W320",
@@ -18,10 +19,10 @@
       "unit": "250 g pack",
       "pricePaise": 39900,
       "active": true,
-      "image": "images/premium-cashew-250g-5bd2b945fc6654b1e9749abd.webp",
-      "masterSku": "RN-PK-001"
+      "image": "images\/premium-cashew-250g-5bd2b945fc6654b1e9749abd.webp"
     },
     {
+      "masterSku": "RN-PK500-31",
       "id": "premium-cashew-500g",
       "name": "Premium Cashew",
       "grade": "Raw & Natural · W320",
@@ -31,10 +32,10 @@
       "unit": "500 g pack",
       "pricePaise": 59900,
       "active": true,
-      "image": "images/premium-cashew-500g-a63dfd61e0cc2988ff5ee1e6.webp",
-      "masterSku": "RN-PK500-31"
+      "image": "images\/premium-cashew-500g-a63dfd61e0cc2988ff5ee1e6.webp"
     },
     {
+      "masterSku": "RN-RK240-004",
       "id": "cashew-roasted-salted-250g",
       "name": "Cashew",
       "grade": "Roasted & Salted · W240",
@@ -44,10 +45,10 @@
       "unit": "250 g pack",
       "pricePaise": 45000,
       "active": true,
-      "image": "images/cashew-roasted-salted-250g-3f94934dc8fd7a96f32cf1d7.webp",
-      "masterSku": "RN-RK240-004"
+      "image": "images\/cashew-roasted-salted-250g-3f94934dc8fd7a96f32cf1d7.webp"
     },
     {
+      "masterSku": "RN-MK240-005",
       "id": "cashew-roasted-masala-250g",
       "name": "Cashew",
       "grade": "Roasted & Masala · W240",
@@ -57,10 +58,10 @@
       "unit": "250 g pack",
       "pricePaise": 38900,
       "active": true,
-      "image": "images/cashew-roasted-masala-250g-ea2f099229282daea2b9068e.webp",
-      "masterSku": "RN-MK240-005"
+      "image": "images\/cashew-roasted-masala-250g-ea2f099229282daea2b9068e.webp"
     },
     {
+      "masterSku": "RN-IPPCH-011",
       "id": "pistachio-roasted-salted-250g",
       "name": "Pistachio",
       "grade": "Roasted & Salted",
@@ -70,10 +71,10 @@
       "unit": "250 g pack",
       "pricePaise": 60000,
       "active": true,
-      "image": "images/pistachio-roasted-salted-250g-898782d12d64bb3a8a896da5.webp",
-      "masterSku": "RN-IPPCH-011"
+      "image": "images\/pistachio-roasted-salted-250g-898782d12d64bb3a8a896da5.webp"
     },
     {
+      "masterSku": "RN-CHIA-17",
       "id": "premium-chia-seeds-250g",
       "name": "Premium Chia Seeds",
       "grade": "",
@@ -83,10 +84,10 @@
       "unit": "250 g pack",
       "pricePaise": 35000,
       "active": true,
-      "image": "images/premium-chia-seeds-250g-eba9abd62f77a456768dba73.webp",
-      "masterSku": "RN-CHIA-17"
+      "image": "images\/premium-chia-seeds-250g-eba9abd62f77a456768dba73.webp"
     },
     {
+      "masterSku": "RN-PA-007",
       "id": "california-almonds-250g",
       "name": "California Almonds",
       "grade": "Raw & Natural",
@@ -96,10 +97,10 @@
       "unit": "250 g pack",
       "pricePaise": 39500,
       "active": true,
-      "image": "images/california-almonds-250g-33b2bd78600f27374d4075a5.webp",
-      "masterSku": "RN-PA-007"
+      "image": "images\/california-almonds-250g-33b2bd78600f27374d4075a5.webp"
     },
     {
+      "masterSku": "RN-SALALMD-013",
       "id": "almonds-roasted-salted-250g",
       "name": "Almonds",
       "grade": "Roasted & Salted",
@@ -109,99 +110,98 @@
       "unit": "250 g pack",
       "pricePaise": 39900,
       "active": true,
-      "image": "images/almonds-roasted-salted-250g-02e618abd8bf52f2366a5c58.webp",
-      "masterSku": "RN-SALALMD-013"
+      "image": "images\/almonds-roasted-salted-250g-02e618abd8bf52f2366a5c58.webp"
     },
     {
+      "masterSku": "RN-PUMP-20",
       "id": "rn-pump-20",
-      "sku": "RN-PUMP-20",
       "name": "Pumpkin Seeds",
       "grade": "Raw & Unsalted",
+      "sku": "RN-PUMP-20",
+      "description": "",
+      "videoUrl": "",
       "unit": "250 g pack",
       "pricePaise": 35000,
       "active": true,
-      "image": "images/product-3106e073fd31a58da1b5066e.webp",
-      "videoUrl": "",
-      "masterSku": "RN-PUMP-20",
-      "description": ""
+      "image": "images\/product-3106e073fd31a58da1b5066e.webp"
     },
     {
+      "masterSku": "XO-7QR5-CDW6",
       "id": "xo-7qr5-cdw6",
-      "sku": "XO-7QR5-CDW6",
       "name": "American Cranberries",
       "grade": "Dried",
+      "sku": "XO-7QR5-CDW6",
+      "description": "",
+      "videoUrl": "",
       "unit": "250 g pack",
       "pricePaise": 35000,
       "active": true,
-      "image": "images/product-79b2aa608c5642c2d19e59e1.webp",
-      "videoUrl": "",
-      "masterSku": "XO-7QR5-CDW6",
-      "description": ""
+      "image": "images\/product-79b2aa608c5642c2d19e59e1.webp"
     },
     {
+      "masterSku": "RN-N&S-13",
       "id": "rn-n-and-s-13",
-      "sku": "RN-N-AND-S-13",
       "name": "Dry Fruit Breakfast Mix",
       "grade": "Nuts & Seeds",
+      "sku": "RN-N-AND-S-13",
+      "description": "",
+      "videoUrl": "",
       "unit": "250 g pack",
       "pricePaise": 28500,
       "active": true,
-      "image": "images/product-a96ce28de8036a43f205fb17.webp",
-      "videoUrl": "",
-      "masterSku": "RN-N&S-13",
-      "description": ""
+      "image": "images\/product-a96ce28de8036a43f205fb17.webp"
     },
     {
+      "masterSku": "RN-JANJ-010",
       "id": "rn-janj-010",
-      "sku": "RN-JANJ-010",
       "name": "Jumbo Anjeer",
       "grade": "Dried Figs",
+      "sku": "RN-JANJ-010",
+      "description": "",
+      "videoUrl": "",
       "unit": "250 g pack",
       "pricePaise": 55000,
       "active": true,
-      "image": "images/product-a051d9748490e26b633235c2.webp",
-      "videoUrl": "",
-      "masterSku": "RN-JANJ-010",
-      "description": ""
+      "image": "images\/product-a051d9748490e26b633235c2.webp"
     },
     {
+      "masterSku": "RN-MK320-006",
       "id": "rn-mk320-006",
-      "sku": "RN-MK320-006",
       "name": "Cashew",
       "grade": "Roasted & Masala · W320",
+      "sku": "RN-MK320-006",
+      "description": "",
+      "videoUrl": "",
       "unit": "250 g pack",
       "pricePaise": 42500,
       "active": true,
-      "image": "images/product-301e7175bd8c4b6f68b646bc.webp",
-      "videoUrl": "",
-      "masterSku": "RN-MK320-006",
-      "description": ""
+      "image": "images\/product-301e7175bd8c4b6f68b646bc.webp"
     },
     {
+      "masterSku": "RN-RK320-003",
       "id": "rn-rk320-003",
-      "sku": "RN-RK320-003",
       "name": "Cashew",
       "grade": "Roasted & Salted · W320",
+      "sku": "RN-RK320-003",
+      "description": "",
+      "videoUrl": "",
       "unit": "250 g pack",
       "pricePaise": 42500,
       "active": true,
-      "image": "images/product-0c991512881223449c1d7c58.webp",
-      "videoUrl": "",
-      "masterSku": "RN-RK320-003",
-      "description": ""
+      "image": "images\/product-0c991512881223449c1d7c58.webp"
     },
     {
+      "masterSku": "RN-PA500-30",
       "id": "rn-pa500-30",
-      "sku": "RN-PA500-30",
       "name": "California Almonds",
       "grade": "Raw & Natural",
+      "sku": "RN-PA500-30",
+      "description": "",
+      "videoUrl": "",
       "unit": "500 g pack",
       "pricePaise": 59900,
       "active": true,
-      "image": "images/product-de2ebe67e3fe93ccbfdec827.webp",
-      "videoUrl": "",
-      "masterSku": "RN-PA500-30",
-      "description": ""
+      "image": "images\/product-de2ebe67e3fe93ccbfdec827.webp"
     }
   ]
 }
