@@ -3,10 +3,10 @@
   "schema": 1,
   "schemaVersion": 1,
   "currency": "INR",
-  "publishedAt": "2026-12-26T13:12:33.276050Z",
-  "version": 19,
-  "reviewedAt": "2026-12-26T13:12:33.276050Z",
-  "batchId": "703a2520-f449-4770-ae79-83c90d7ed5d3",
+  "publishedAt": "2026-12-26T13:42:49.997071Z",
+  "version": 20,
+  "reviewedAt": "2026-12-26T13:42:49.997071Z",
+  "batchId": "0d7df0bd-b736-4de6-90fe-424df671099f",
   "products": [
     {
       "masterSku": "RN-PK-001",
@@ -17,7 +17,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "250 g pack",
-      "pricePaise": 39900,
+      "pricePaise": 40000,
       "active": true,
       "image": "images\/premium-cashew-250g-5bd2b945fc6654b1e9749abd.webp"
     },
