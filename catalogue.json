@@ -3,10 +3,10 @@
   "schema": 1,
   "schemaVersion": 1,
   "currency": "INR",
-  "publishedAt": "2026-12-27T13:07:06.692928Z",
-  "version": 27,
-  "reviewedAt": "2026-12-27T13:07:06.692928Z",
-  "batchId": "694b9fbf-9dbc-45f8-983b-9c57626fcf37",
+  "publishedAt": "2026-12-27T13:08:26.544601Z",
+  "version": 28,
+  "reviewedAt": "2026-12-27T13:08:26.544601Z",
+  "batchId": "ba88091e-82c4-4395-a41c-f0802914c015",
   "products": [
     {
       "masterSku": "RN-PA500-30",
@@ -210,17 +210,9 @@
       "sku": "xc",
       "description": "x",
       "videoUrl": "",
-      "offer": {
-        "title": "New year",
-        "details": "Special",
-        "startsAt": "2026-12-26T18:30:00Z",
-        "endsAt": "2027-01-03T18:30:00Z",
-        "fixedPaise": 20000,
-        "banner": true
-      },
       "unit": "250 g pack",
       "pricePaise": 25000,
-      "active": true,
+      "active": false,
       "image": "images\/product-2c6f2b0d66c28a118250aacf.webp"
     }
   ]
