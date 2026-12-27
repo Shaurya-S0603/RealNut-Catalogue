@@ -3,11 +3,24 @@
   "schema": 1,
   "schemaVersion": 1,
   "currency": "INR",
-  "publishedAt": "2026-12-27T05:52:48.124273Z",
-  "version": 25,
+  "publishedAt": "2026-12-27T07:03:18.185659Z",
+  "version": 26,
   "reviewedAt": "2026-12-27T05:52:48.124273Z",
-  "batchId": "c4690d31-eea3-4172-8d4d-3dca764cb0e5",
+  "batchId": "4230f165-dc57-4e32-abbe-d9ca74de0c99",
   "products": [
+    {
+      "masterSku": "RN-PA500-30",
+      "id": "rn-pa500-30",
+      "name": "California Almonds",
+      "grade": "Raw & Natural",
+      "sku": "RN-PA500-30",
+      "description": "",
+      "videoUrl": "",
+      "unit": "500 g pack",
+      "pricePaise": 52000,
+      "active": true,
+      "image": "images\/product-de2ebe67e3fe93ccbfdec827.webp"
+    },
     {
       "masterSku": "RN-PK-001",
       "id": "premium-cashew-250g",
@@ -189,19 +202,6 @@
       "pricePaise": 25000,
       "active": true,
       "image": "images\/product-0c991512881223449c1d7c58.webp"
-    },
-    {
-      "masterSku": "RN-PA500-30",
-      "id": "rn-pa500-30",
-      "name": "California Almonds",
-      "grade": "Raw & Natural",
-      "sku": "RN-PA500-30",
-      "description": "",
-      "videoUrl": "",
-      "unit": "500 g pack",
-      "pricePaise": 52000,
-      "active": true,
-      "image": "images\/product-de2ebe67e3fe93ccbfdec827.webp"
     },
     {
       "id": "product-791aa07a-904a-4281-b5d8-85e70a5edd06",
