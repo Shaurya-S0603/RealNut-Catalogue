@@ -3,10 +3,10 @@
   "schema": 1,
   "schemaVersion": 1,
   "currency": "INR",
-  "publishedAt": "2026-12-26T13:51:09.203830Z",
-  "version": 24,
-  "reviewedAt": "2026-12-26T13:51:09.203830Z",
-  "batchId": "9f870423-6f87-4865-9c44-804b48f0fbb5",
+  "publishedAt": "2026-12-27T05:52:48.124273Z",
+  "version": 25,
+  "reviewedAt": "2026-12-27T05:52:48.124273Z",
+  "batchId": "c4690d31-eea3-4172-8d4d-3dca764cb0e5",
   "products": [
     {
       "masterSku": "RN-PK-001",
@@ -17,7 +17,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "250 g pack",
-      "pricePaise": 40000,
+      "pricePaise": 24500,
       "active": true,
       "image": "images\/premium-cashew-250g-5bd2b945fc6654b1e9749abd.webp"
     },
@@ -30,7 +30,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "500 g pack",
-      "pricePaise": 60000,
+      "pricePaise": 49000,
       "active": true,
       "image": "images\/premium-cashew-500g-a63dfd61e0cc2988ff5ee1e6.webp"
     },
@@ -43,7 +43,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "250 g pack",
-      "pricePaise": 45000,
+      "pricePaise": 27500,
       "active": true,
       "image": "images\/cashew-roasted-salted-250g-3f94934dc8fd7a96f32cf1d7.webp"
     },
@@ -56,7 +56,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "250 g pack",
-      "pricePaise": 39000,
+      "pricePaise": 27500,
       "active": true,
       "image": "images\/cashew-roasted-masala-250g-ea2f099229282daea2b9068e.webp"
     },
@@ -69,7 +69,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "250 g pack",
-      "pricePaise": 60000,
+      "pricePaise": 42250,
       "active": true,
       "image": "images\/pistachio-roasted-salted-250g-898782d12d64bb3a8a896da5.webp"
     },
@@ -82,7 +82,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "250 g pack",
-      "pricePaise": 35000,
+      "pricePaise": 8125,
       "active": true,
       "image": "images\/premium-chia-seeds-250g-eba9abd62f77a456768dba73.webp"
     },
@@ -95,7 +95,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "250 g pack",
-      "pricePaise": 39500,
+      "pricePaise": 26000,
       "active": true,
       "image": "images\/california-almonds-250g-33b2bd78600f27374d4075a5.webp"
     },
@@ -108,7 +108,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "250 g pack",
-      "pricePaise": 40000,
+      "pricePaise": 28000,
       "active": true,
       "image": "images\/almonds-roasted-salted-250g-02e618abd8bf52f2366a5c58.webp"
     },
@@ -121,7 +121,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "250 g pack",
-      "pricePaise": 35000,
+      "pricePaise": 16250,
       "active": true,
       "image": "images\/product-3106e073fd31a58da1b5066e.webp"
     },
@@ -134,7 +134,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "250 g pack",
-      "pricePaise": 35000,
+      "pricePaise": 15000,
       "active": true,
       "image": "images\/product-79b2aa608c5642c2d19e59e1.webp"
     },
@@ -147,7 +147,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "250 g pack",
-      "pricePaise": 28500,
+      "pricePaise": 16000,
       "active": true,
       "image": "images\/product-a96ce28de8036a43f205fb17.webp"
     },
@@ -160,7 +160,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "250 g pack",
-      "pricePaise": 55000,
+      "pricePaise": 26250,
       "active": true,
       "image": "images\/product-a051d9748490e26b633235c2.webp"
     },
@@ -173,7 +173,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "250 g pack",
-      "pricePaise": 42500,
+      "pricePaise": 25000,
       "active": true,
       "image": "images\/product-301e7175bd8c4b6f68b646bc.webp"
     },
@@ -186,7 +186,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "250 g pack",
-      "pricePaise": 42500,
+      "pricePaise": 25000,
       "active": true,
       "image": "images\/product-0c991512881223449c1d7c58.webp"
     },
@@ -199,7 +199,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "500 g pack",
-      "pricePaise": 60000,
+      "pricePaise": 52000,
       "active": true,
       "image": "images\/product-de2ebe67e3fe93ccbfdec827.webp"
     },
