@@ -3,10 +3,10 @@
   "schema": 1,
   "schemaVersion": 1,
   "currency": "INR",
-  "publishedAt": "2026-12-28T16:25:06.287113Z",
-  "version": 37,
-  "reviewedAt": "2026-12-28T16:25:06.287113Z",
-  "batchId": "88da417c-1e6f-4134-98b7-381e25ca48c7",
+  "publishedAt": "2026-12-28T16:26:34.038858Z",
+  "version": 38,
+  "reviewedAt": "2026-12-28T16:26:34.038858Z",
+  "batchId": "b2a2a532-9b07-4782-a8c2-c7186b5cb249",
   "products": [
     {
       "masterSku": "RN-CP250GM-33",
@@ -43,7 +43,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "250 g pack",
-      "pricePaise": 42250,
+      "pricePaise": 41500,
       "active": true,
       "image": "images\/pistachio-roasted-salted-250g-898782d12d64bb3a8a896da5.webp"
     },
