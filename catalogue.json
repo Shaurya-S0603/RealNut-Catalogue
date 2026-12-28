@@ -3,10 +3,10 @@
   "schema": 1,
   "schemaVersion": 1,
   "currency": "INR",
-  "publishedAt": "2026-12-28T16:18:50.794202Z",
-  "version": 35,
+  "publishedAt": "2026-12-28T16:21:23.260621Z",
+  "version": 36,
   "reviewedAt": "2026-12-28T15:57:41.314913Z",
-  "batchId": "8f2aa241-8893-4630-bac4-c586367c99f2",
+  "batchId": "c11c7e81-7a91-44e2-84af-7485b73ed117",
   "products": [
     {
       "masterSku": "RN-CP250GM-33",
@@ -294,19 +294,6 @@
       "image": "images\/product-a051d9748490e26b633235c2.webp"
     },
     {
-      "masterSku": "RN-SPJ500GM-34",
-      "id": "rn-spj500gm-34",
-      "name": "Shahi Jumbo Pistachios · Golden Box",
-      "grade": "Roasted & Salted",
-      "sku": "RN-SPJ500GM-34",
-      "description": "",
-      "videoUrl": "",
-      "unit": "500 g pack",
-      "pricePaise": 109900,
-      "active": true,
-      "image": "images\/product-8fd3cdc72a76919793655ad3.webp"
-    },
-    {
       "masterSku": "RN-SPJ250GM-35",
       "id": "rn-spj250gm-35",
       "name": "Shahi Jumbo Pistachios · Golden Box",
@@ -318,6 +305,19 @@
       "pricePaise": 59900,
       "active": true,
       "image": "images\/product-6ff074bee0e0d79fda2fc0f5.webp"
+    },
+    {
+      "masterSku": "RN-SPJ500GM-34",
+      "id": "rn-spj500gm-34",
+      "name": "Shahi Jumbo Pistachios · Golden Box",
+      "grade": "Roasted & Salted",
+      "sku": "RN-SPJ500GM-34",
+      "description": "",
+      "videoUrl": "",
+      "unit": "500 g pack",
+      "pricePaise": 109900,
+      "active": true,
+      "image": "images\/product-8fd3cdc72a76919793655ad3.webp"
     },
     {
       "masterSku": "RN-PIL10KG-36",
