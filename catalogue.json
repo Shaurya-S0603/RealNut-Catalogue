@@ -3,10 +3,10 @@
   "schema": 1,
   "schemaVersion": 1,
   "currency": "INR",
-  "publishedAt": "2026-12-28T16:21:23.260621Z",
-  "version": 36,
-  "reviewedAt": "2026-12-28T15:57:41.314913Z",
-  "batchId": "c11c7e81-7a91-44e2-84af-7485b73ed117",
+  "publishedAt": "2026-12-28T16:25:06.287113Z",
+  "version": 37,
+  "reviewedAt": "2026-12-28T16:25:06.287113Z",
+  "batchId": "88da417c-1e6f-4134-98b7-381e25ca48c7",
   "products": [
     {
       "masterSku": "RN-CP250GM-33",
@@ -17,7 +17,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "250 g pack",
-      "pricePaise": 49900,
+      "pricePaise": 42000,
       "active": true,
       "image": "images\/product-5de39192ef31e0442331dd2f.webp"
     },
@@ -30,7 +30,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "250 g pack",
-      "pricePaise": 54900,
+      "pricePaise": 41250,
       "active": true,
       "image": "images\/product-5925a52ab80180455300780b.webp"
     },
@@ -56,7 +56,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "100 g pack",
-      "pricePaise": 25000,
+      "pricePaise": 16800,
       "active": true,
       "image": "images\/product-92b353aa040f9658dac1ac87.webp"
     },
@@ -95,7 +95,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "100 g pack",
-      "pricePaise": 16700,
+      "pricePaise": 10300,
       "active": true,
       "image": "images\/product-ecffd6f08dc39c1b4643477a.webp"
     },
@@ -108,7 +108,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "100 g pack",
-      "pricePaise": 17900,
+      "pricePaise": 10300,
       "active": true,
       "image": "images\/product-45e0e8810821a32488da28f2.webp"
     },
@@ -224,7 +224,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "100 g pack",
-      "pricePaise": 17600,
+      "pricePaise": 11500,
       "active": true,
       "image": "images\/product-f3acace5442b1eff0aeef313.webp"
     },
@@ -302,7 +302,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "250 g pack",
-      "pricePaise": 59900,
+      "pricePaise": 44500,
       "active": true,
       "image": "images\/product-6ff074bee0e0d79fda2fc0f5.webp"
     },
@@ -315,7 +315,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "500 g pack",
-      "pricePaise": 109900,
+      "pricePaise": 89000,
       "active": true,
       "image": "images\/product-8fd3cdc72a76919793655ad3.webp"
     },
@@ -328,7 +328,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "10 kg pack",
-      "pricePaise": 1000000,
+      "pricePaise": 1620000,
       "active": true,
       "image": "images\/product-892ef08bbf373823a56407e4.webp"
     },
@@ -400,13 +400,13 @@
     {
       "masterSku": "RN-AUSPL10KG-37",
       "id": "rn-auspl10kg-37",
-      "name": "Australian Pistachios",
+      "name": "California Pistachios",
       "grade": "Loose · Roasted & Salted",
       "sku": "RN-AUSPL10KG-37",
       "description": "",
       "videoUrl": "",
       "unit": "10 kg pack",
-      "pricePaise": 1000000,
+      "pricePaise": 1650000,
       "active": true,
       "image": "images\/product-892ef08bbf373823a56407e4.webp"
     },
@@ -419,7 +419,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "10 kg pack",
-      "pricePaise": 1000000,
+      "pricePaise": 1710000,
       "active": true,
       "image": "images\/product-892ef08bbf373823a56407e4.webp"
     },
@@ -432,7 +432,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "10 kg pack",
-      "pricePaise": 1000000,
+      "pricePaise": 1750000,
       "active": true,
       "image": "images\/product-892ef08bbf373823a56407e4.webp"
     },
@@ -445,7 +445,7 @@
       "description": "",
       "videoUrl": "",
       "unit": "10 kg pack",
-      "pricePaise": 1000000,
+      "pricePaise": 1770000,
       "active": true,
       "image": "images\/product-892ef08bbf373823a56407e4.webp"
     }
