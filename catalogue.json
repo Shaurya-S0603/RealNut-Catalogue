@@ -3,10 +3,10 @@
   "schema": 1,
   "schemaVersion": 1,
   "currency": "INR",
-  "publishedAt": "2026-12-28T13:50:49Z",
-  "version": 29,
+  "publishedAt": "2026-12-28T13:59:35Z",
+  "version": 30,
   "reviewedAt": "2026-12-27T13:08:26.544601Z",
-  "batchId": "d8773c4d-15f3-4320-8c84-ad8dafe04435",
+  "batchId": "3e619073-e519-432c-a6c5-6f5d29ff1c09",
   "products": [
     {
       "masterSku": "RN-PA500-30",
@@ -396,6 +396,58 @@
       "pricePaise": 300000,
       "active": true,
       "image": "images/product-e908d9b96cdf7ae9751445a4.webp"
+    },
+    {
+      "id": "rn-mk100gm-18",
+      "name": "Cashew",
+      "sku": "RN-MK100GM-18",
+      "masterSku": "RN-MK100GM-18",
+      "grade": "Roasted & Masala · W320",
+      "unit": "100 g pack",
+      "pricePaise": 17900,
+      "description": "",
+      "videoUrl": "",
+      "active": true,
+      "image": "images/product-45e0e8810821a32488da28f2.webp"
+    },
+    {
+      "id": "rn-ralmond100gm-24",
+      "name": "Almonds",
+      "sku": "RN-RALMOND100GM-24",
+      "masterSku": "RN-RALMOND100GM-24",
+      "grade": "Roasted & Salted",
+      "unit": "100 g pack",
+      "pricePaise": 17600,
+      "description": "",
+      "videoUrl": "",
+      "active": true,
+      "image": "images/product-f3acace5442b1eff0aeef313.webp"
+    },
+    {
+      "id": "rn-pista100gm-21",
+      "name": "Pistachio",
+      "sku": "RN-PISTA100GM-21",
+      "masterSku": "RN-PISTA100GM-21",
+      "grade": "Roasted & Salted",
+      "unit": "100 g pack",
+      "pricePaise": 25000,
+      "description": "",
+      "videoUrl": "",
+      "active": true,
+      "image": "images/product-92b353aa040f9658dac1ac87.webp"
+    },
+    {
+      "id": "rn-r-and-scshw320100gm-23",
+      "name": "Cashew",
+      "sku": "RN-R-AND-SCSHW320100GM-23",
+      "masterSku": "RN-R&SCSHW320100GM-23",
+      "grade": "Roasted & Salted · W320",
+      "unit": "100 g pack",
+      "pricePaise": 16700,
+      "description": "",
+      "videoUrl": "",
+      "active": true,
+      "image": "images/product-ecffd6f08dc39c1b4643477a.webp"
     }
   ]
 }
