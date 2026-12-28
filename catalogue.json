@@ -3,10 +3,10 @@
   "schema": 1,
   "schemaVersion": 1,
   "currency": "INR",
-  "publishedAt": "2026-12-27T13:08:26.544601Z",
-  "version": 28,
+  "publishedAt": "2026-12-28T13:50:49Z",
+  "version": 29,
   "reviewedAt": "2026-12-27T13:08:26.544601Z",
-  "batchId": "ba88091e-82c4-4395-a41c-f0802914c015",
+  "batchId": "d8773c4d-15f3-4320-8c84-ad8dafe04435",
   "products": [
     {
       "masterSku": "RN-PA500-30",
@@ -19,7 +19,7 @@
       "unit": "500 g pack",
       "pricePaise": 52000,
       "active": true,
-      "image": "images\/product-de2ebe67e3fe93ccbfdec827.webp"
+      "image": "images/product-de2ebe67e3fe93ccbfdec827.webp"
     },
     {
       "masterSku": "RN-PK-001",
@@ -32,7 +32,7 @@
       "unit": "250 g pack",
       "pricePaise": 24500,
       "active": true,
-      "image": "images\/premium-cashew-250g-5bd2b945fc6654b1e9749abd.webp"
+      "image": "images/premium-cashew-250g-5bd2b945fc6654b1e9749abd.webp"
     },
     {
       "masterSku": "RN-PK500-31",
@@ -45,7 +45,7 @@
       "unit": "500 g pack",
       "pricePaise": 49000,
       "active": true,
-      "image": "images\/premium-cashew-500g-a63dfd61e0cc2988ff5ee1e6.webp"
+      "image": "images/premium-cashew-500g-a63dfd61e0cc2988ff5ee1e6.webp"
     },
     {
       "masterSku": "RN-RK240-004",
@@ -58,7 +58,7 @@
       "unit": "250 g pack",
       "pricePaise": 27500,
       "active": true,
-      "image": "images\/cashew-roasted-salted-250g-3f94934dc8fd7a96f32cf1d7.webp"
+      "image": "images/cashew-roasted-salted-250g-3f94934dc8fd7a96f32cf1d7.webp"
     },
     {
       "masterSku": "RN-MK240-005",
@@ -71,7 +71,7 @@
       "unit": "250 g pack",
       "pricePaise": 27500,
       "active": true,
-      "image": "images\/cashew-roasted-masala-250g-ea2f099229282daea2b9068e.webp"
+      "image": "images/cashew-roasted-masala-250g-ea2f099229282daea2b9068e.webp"
     },
     {
       "masterSku": "RN-IPPCH-011",
@@ -84,7 +84,7 @@
       "unit": "250 g pack",
       "pricePaise": 42250,
       "active": true,
-      "image": "images\/pistachio-roasted-salted-250g-898782d12d64bb3a8a896da5.webp"
+      "image": "images/pistachio-roasted-salted-250g-898782d12d64bb3a8a896da5.webp"
     },
     {
       "masterSku": "RN-CHIA-17",
@@ -97,7 +97,7 @@
       "unit": "250 g pack",
       "pricePaise": 8125,
       "active": true,
-      "image": "images\/premium-chia-seeds-250g-eba9abd62f77a456768dba73.webp"
+      "image": "images/premium-chia-seeds-250g-eba9abd62f77a456768dba73.webp"
     },
     {
       "masterSku": "RN-PA-007",
@@ -110,7 +110,7 @@
       "unit": "250 g pack",
       "pricePaise": 26000,
       "active": true,
-      "image": "images\/california-almonds-250g-33b2bd78600f27374d4075a5.webp"
+      "image": "images/california-almonds-250g-33b2bd78600f27374d4075a5.webp"
     },
     {
       "masterSku": "RN-SALALMD-013",
@@ -123,7 +123,7 @@
       "unit": "250 g pack",
       "pricePaise": 28000,
       "active": true,
-      "image": "images\/almonds-roasted-salted-250g-02e618abd8bf52f2366a5c58.webp"
+      "image": "images/almonds-roasted-salted-250g-02e618abd8bf52f2366a5c58.webp"
     },
     {
       "masterSku": "RN-PUMP-20",
@@ -136,7 +136,7 @@
       "unit": "250 g pack",
       "pricePaise": 16250,
       "active": true,
-      "image": "images\/product-3106e073fd31a58da1b5066e.webp"
+      "image": "images/product-3106e073fd31a58da1b5066e.webp"
     },
     {
       "masterSku": "XO-7QR5-CDW6",
@@ -149,7 +149,7 @@
       "unit": "250 g pack",
       "pricePaise": 15000,
       "active": true,
-      "image": "images\/product-79b2aa608c5642c2d19e59e1.webp"
+      "image": "images/product-79b2aa608c5642c2d19e59e1.webp"
     },
     {
       "masterSku": "RN-N&S-13",
@@ -162,7 +162,7 @@
       "unit": "250 g pack",
       "pricePaise": 16000,
       "active": true,
-      "image": "images\/product-a96ce28de8036a43f205fb17.webp"
+      "image": "images/product-a96ce28de8036a43f205fb17.webp"
     },
     {
       "masterSku": "RN-JANJ-010",
@@ -175,7 +175,7 @@
       "unit": "250 g pack",
       "pricePaise": 26250,
       "active": true,
-      "image": "images\/product-a051d9748490e26b633235c2.webp"
+      "image": "images/product-a051d9748490e26b633235c2.webp"
     },
     {
       "masterSku": "RN-MK320-006",
@@ -188,7 +188,7 @@
       "unit": "250 g pack",
       "pricePaise": 25000,
       "active": true,
-      "image": "images\/product-301e7175bd8c4b6f68b646bc.webp"
+      "image": "images/product-301e7175bd8c4b6f68b646bc.webp"
     },
     {
       "masterSku": "RN-RK320-003",
@@ -201,7 +201,7 @@
       "unit": "250 g pack",
       "pricePaise": 25000,
       "active": true,
-      "image": "images\/product-0c991512881223449c1d7c58.webp"
+      "image": "images/product-0c991512881223449c1d7c58.webp"
     },
     {
       "id": "product-791aa07a-904a-4281-b5d8-85e70a5edd06",
@@ -213,7 +213,189 @@
       "unit": "250 g pack",
       "pricePaise": 25000,
       "active": false,
-      "image": "images\/product-2c6f2b0d66c28a118250aacf.webp"
+      "image": "images/product-2c6f2b0d66c28a118250aacf.webp"
+    },
+    {
+      "masterSku": "RN-IPIR250GM-32",
+      "id": "rn-ipir250gm-32",
+      "name": "Iranian Pistachios · Red Pouch",
+      "grade": "Roasted & Salted",
+      "sku": "RN-IPIR250GM-32",
+      "description": "",
+      "videoUrl": "",
+      "unit": "250 g pack",
+      "pricePaise": 54900,
+      "active": true,
+      "image": "images/product-5925a52ab80180455300780b.webp"
+    },
+    {
+      "masterSku": "RN-CP250GM-33",
+      "id": "rn-cp250gm-33",
+      "name": "California Pistachios · Blue Pouch",
+      "grade": "Roasted & Salted",
+      "sku": "RN-CP250GM-33",
+      "description": "",
+      "videoUrl": "",
+      "unit": "250 g pack",
+      "pricePaise": 49900,
+      "active": true,
+      "image": "images/product-5de39192ef31e0442331dd2f.webp"
+    },
+    {
+      "masterSku": "RN-SPJ500GM-34",
+      "id": "rn-spj500gm-34",
+      "name": "Shahi Jumbo Pistachios · Golden Box",
+      "grade": "Roasted & Salted",
+      "sku": "RN-SPJ500GM-34",
+      "description": "",
+      "videoUrl": "",
+      "unit": "500 g pack",
+      "pricePaise": 109900,
+      "active": true,
+      "image": "images/product-8fd3cdc72a76919793655ad3.webp"
+    },
+    {
+      "masterSku": "RN-SPJ250GM-35",
+      "id": "rn-spj250gm-35",
+      "name": "Shahi Jumbo Pistachios · Golden Box",
+      "grade": "Roasted & Salted",
+      "sku": "RN-SPJ250GM-35",
+      "description": "",
+      "videoUrl": "",
+      "unit": "250 g pack",
+      "pricePaise": 59900,
+      "active": true,
+      "image": "images/product-6ff074bee0e0d79fda2fc0f5.webp"
+    },
+    {
+      "masterSku": "RN-PIL10KG-36",
+      "id": "rn-pil10kg-36",
+      "name": "Irani Pistachios",
+      "grade": "Loose · Roasted & Salted",
+      "sku": "RN-PIL10KG-36",
+      "description": "",
+      "videoUrl": "",
+      "unit": "10 kg pack",
+      "pricePaise": 10000000,
+      "active": true,
+      "image": "images/product-892ef08bbf373823a56407e4.webp"
+    },
+    {
+      "masterSku": "RN-AUSPL10KG-37",
+      "id": "rn-auspl10kg-37",
+      "name": "Australian Pistachios",
+      "grade": "Loose · Roasted & Salted",
+      "sku": "RN-AUSPL10KG-37",
+      "description": "",
+      "videoUrl": "",
+      "unit": "10 kg pack",
+      "pricePaise": 10000000,
+      "active": true,
+      "image": "images/product-892ef08bbf373823a56407e4.webp"
+    },
+    {
+      "masterSku": "RN-SUJUL10KG-38",
+      "id": "rn-sujul10kg-38",
+      "name": "Super Jumbo Pistachios",
+      "grade": "Loose · Roasted & Salted",
+      "sku": "RN-SUJUL10KG-38",
+      "description": "",
+      "videoUrl": "",
+      "unit": "10 kg pack",
+      "pricePaise": 10000000,
+      "active": true,
+      "image": "images/product-892ef08bbf373823a56407e4.webp"
+    },
+    {
+      "masterSku": "RN-C1820-10KG-40",
+      "id": "rn-c1820-10kg-40",
+      "name": "California 18/20 Pistachios",
+      "grade": "Loose · Roasted & Salted",
+      "sku": "RN-C1820-10KG-40",
+      "description": "",
+      "videoUrl": "",
+      "unit": "10 kg pack",
+      "pricePaise": 10000000,
+      "active": true,
+      "image": "images/product-892ef08bbf373823a56407e4.webp"
+    },
+    {
+      "masterSku": "RN-IRAKB10KG-41",
+      "id": "rn-irakb10kg-41",
+      "name": "Irani Akbari Pistachios",
+      "grade": "Loose · Roasted & Salted",
+      "sku": "RN-IRAKB10KG-41",
+      "description": "",
+      "videoUrl": "",
+      "unit": "10 kg pack",
+      "pricePaise": 10000000,
+      "active": true,
+      "image": "images/product-892ef08bbf373823a56407e4.webp"
+    },
+    {
+      "masterSku": "WGIFT-SS-300G",
+      "id": "wgift-ss-300g",
+      "name": "Dry Fruit Gift Pack",
+      "grade": "Cashews, Almonds & Raisins",
+      "sku": "WGIFT-SS-300G",
+      "description": "",
+      "videoUrl": "",
+      "unit": "300 g pack",
+      "pricePaise": 85000,
+      "active": true,
+      "image": "images/product-482ce2c51bead3b3b4e72df6.webp"
+    },
+    {
+      "masterSku": "WGIFT-RS-400G",
+      "id": "wgift-rs-400g",
+      "name": "Dry Fruit Gift Pack",
+      "grade": "Mixed Nuts & Raisins",
+      "sku": "WGIFT-RS-400G",
+      "description": "",
+      "videoUrl": "",
+      "unit": "400 g pack",
+      "pricePaise": 115000,
+      "active": true,
+      "image": "images/product-62e4af56d1bf792bb01ed24c.webp"
+    },
+    {
+      "masterSku": "WGIFT-RS-500G",
+      "id": "wgift-rs-500g",
+      "name": "Dry Fruit Gift Pack",
+      "grade": "Masala Cashews & Mixed Dry Fruits",
+      "sku": "WGIFT-RS-500G",
+      "description": "",
+      "videoUrl": "",
+      "unit": "500 g pack",
+      "pricePaise": 140000,
+      "active": true,
+      "image": "images/product-ee4b493fa3b67c67c06ab635.webp"
+    },
+    {
+      "masterSku": "WGIFT-RS-800G",
+      "id": "wgift-rs-800g",
+      "name": "Dry Fruit Gift Pack",
+      "grade": "Mixed Nuts & Raisins",
+      "sku": "WGIFT-RS-800G",
+      "description": "",
+      "videoUrl": "",
+      "unit": "800 g pack",
+      "pricePaise": 200000,
+      "active": true,
+      "image": "images/product-8f16fbeca30cfa6315c85055.webp"
+    },
+    {
+      "masterSku": "WGIFT-RS-1KG",
+      "id": "wgift-rs-1kg",
+      "name": "Dry Fruit Gift Pack",
+      "grade": "Mixed Nuts & Raisins",
+      "sku": "WGIFT-RS-1KG",
+      "description": "",
+      "videoUrl": "",
+      "unit": "1 kg pack",
+      "pricePaise": 300000,
+      "active": true,
+      "image": "images/product-e908d9b96cdf7ae9751445a4.webp"
     }
   ]
 }
