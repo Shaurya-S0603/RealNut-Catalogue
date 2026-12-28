@@ -3,10 +3,10 @@
   "schema": 1,
   "schemaVersion": 1,
   "currency": "INR",
-  "publishedAt": "2026-12-28T13:59:35Z",
-  "version": 30,
+  "publishedAt": "2026-12-28T14:00:40Z",
+  "version": 31,
   "reviewedAt": "2026-12-27T13:08:26.544601Z",
-  "batchId": "3e619073-e519-432c-a6c5-6f5d29ff1c09",
+  "batchId": "d69731ee-c228-468a-95f7-c9d25437c50b",
   "products": [
     {
       "masterSku": "RN-PA500-30",
@@ -340,7 +340,7 @@
       "sku": "WGIFT-SS-300G",
       "description": "",
       "videoUrl": "",
-      "unit": "300 g pack",
+      "unit": "300 g gift pack",
       "pricePaise": 85000,
       "active": true,
       "image": "images/product-482ce2c51bead3b3b4e72df6.webp"
@@ -353,7 +353,7 @@
       "sku": "WGIFT-RS-400G",
       "description": "",
       "videoUrl": "",
-      "unit": "400 g pack",
+      "unit": "400 g gift pack",
       "pricePaise": 115000,
       "active": true,
       "image": "images/product-62e4af56d1bf792bb01ed24c.webp"
@@ -366,7 +366,7 @@
       "sku": "WGIFT-RS-500G",
       "description": "",
       "videoUrl": "",
-      "unit": "500 g pack",
+      "unit": "500 g gift pack",
       "pricePaise": 140000,
       "active": true,
       "image": "images/product-ee4b493fa3b67c67c06ab635.webp"
@@ -379,7 +379,7 @@
       "sku": "WGIFT-RS-800G",
       "description": "",
       "videoUrl": "",
-      "unit": "800 g pack",
+      "unit": "800 g gift pack",
       "pricePaise": 200000,
       "active": true,
       "image": "images/product-8f16fbeca30cfa6315c85055.webp"
@@ -392,7 +392,7 @@
       "sku": "WGIFT-RS-1KG",
       "description": "",
       "videoUrl": "",
-      "unit": "1 kg pack",
+      "unit": "1 kg gift pack",
       "pricePaise": 300000,
       "active": true,
       "image": "images/product-e908d9b96cdf7ae9751445a4.webp"
