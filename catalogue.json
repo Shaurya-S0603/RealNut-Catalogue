@@ -3,10 +3,10 @@
   "schema": 1,
   "schemaVersion": 1,
   "currency": "INR",
-  "publishedAt": "2026-12-28T16:26:34.038858Z",
-  "version": 38,
-  "reviewedAt": "2026-12-28T16:26:34.038858Z",
-  "batchId": "b2a2a532-9b07-4782-a8c2-c7186b5cb249",
+  "publishedAt": "2026-12-28T16:30:04.050726Z",
+  "version": 39,
+  "reviewedAt": "2026-12-28T16:30:04.050726Z",
+  "batchId": "307b8476-4693-4e5b-8b64-ca13a1e53c63",
   "products": [
     {
       "masterSku": "RN-CP250GM-33",
@@ -330,7 +330,7 @@
       "unit": "10 kg pack",
       "pricePaise": 1620000,
       "active": true,
-      "image": "images\/product-892ef08bbf373823a56407e4.webp"
+      "image": "images\/product-e0c4f4e18d739a1d3a5917c6.webp"
     },
     {
       "masterSku": "WGIFT-SS-300G",
@@ -408,7 +408,7 @@
       "unit": "10 kg pack",
       "pricePaise": 1650000,
       "active": true,
-      "image": "images\/product-892ef08bbf373823a56407e4.webp"
+      "image": "images\/product-e0c4f4e18d739a1d3a5917c6.webp"
     },
     {
       "masterSku": "RN-SUJUL10KG-38",
@@ -421,7 +421,7 @@
       "unit": "10 kg pack",
       "pricePaise": 1710000,
       "active": true,
-      "image": "images\/product-892ef08bbf373823a56407e4.webp"
+      "image": "images\/product-e0c4f4e18d739a1d3a5917c6.webp"
     },
     {
       "masterSku": "RN-C1820-10KG-40",
@@ -434,7 +434,7 @@
       "unit": "10 kg pack",
       "pricePaise": 1750000,
       "active": true,
-      "image": "images\/product-892ef08bbf373823a56407e4.webp"
+      "image": "images\/product-e0c4f4e18d739a1d3a5917c6.webp"
     },
     {
       "masterSku": "RN-IRAKB10KG-41",
@@ -447,7 +447,7 @@
       "unit": "10 kg pack",
       "pricePaise": 1770000,
       "active": true,
-      "image": "images\/product-892ef08bbf373823a56407e4.webp"
+      "image": "images\/product-e0c4f4e18d739a1d3a5917c6.webp"
     }
   ]
 }
