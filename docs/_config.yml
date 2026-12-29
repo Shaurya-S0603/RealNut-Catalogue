@@ -1,0 +1,10 @@
+title: RealNut
+baseurl: /RealNut-Catalogue
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
